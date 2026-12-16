@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Cuci Motor Reguler",
+    "vehicle_type": "motor",
+    "price": 15000,
+    "description": "Pembersihan bodi, roda, dan pengeringan.",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Cuci Motor Premium",
+    "vehicle_type": "motor",
+    "price": 25000,
+    "description": "Pembersihan menyeluruh dengan finishing detail.",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Cuci Mobil Reguler",
+    "vehicle_type": "mobil",
+    "price": 45000,
+    "description": "Cuci eksterior, roda, dan pengeringan.",
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "Cuci Mobil Premium",
+    "vehicle_type": "mobil",
+    "price": 75000,
+    "description": "Cuci eksterior dan interior dengan finishing.",
+    "active": true
+  }
+]
